@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerenciar Estoque</title>
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="icon" href="logo.jpg" type="image/jpg">
+</head>
+
+<body>
+
+  <!-- MODAL SENHA -->
+  <div class="fundo-modal" id="modalSenha">
+    <div class="modal-idade">
+      <h2>Acesso ao Estoque</h2>
+      <p>Digite a senha para continuar:</p>
+
+      <input type="password" id="senhaEstoque" placeholder="Senha"
+        style="padding:10px; width: 100%; border-radius:8px; border:1px solid #ccc; margin-bottom: 15px;">
+
+      <button class="btn-sim" onclick="verificarSenhaEstoque()">Entrar</button>
+    </div>
+  </div>
+
+  <!-- CONTEÚDO DO ESTOQUE ESCONDIDO -->
+  <div id="conteudoEstoque" style="display: none;">
+
+    <nav>
+      <div class="nav-esquerda">
+        <img src="logo.jpg" class="logo-nav" alt="Logo Cachacinha" />
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Inicio</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="novidades.html">Novidades</a>
+        <a href="contato.html">Contato</a>
+        <a href="estoque.html">Estoque</a>
+      </div>
+    </nav>
+
+    <section class="estoque-section">
+      <h1>Gerenciar Estoque</h1>
+
+      <div id="containerFormularioEstoque">
+        <form id="formBebida">
+          <label>Nome: <input type="text" id="nomeProduto" required /></label>
+          <label>Valor: <input type="number" id="valorProduto" step="0.01" required /></label>
+          <label>Quantidade: <input type="number" id="qtdProduto" required /></label>
+
+          <label>Tipo:
+            <select id="tipoProduto">
+              <option value="">Selecione o tipo</option>
+            </select>
+          </label>
+
+          <button type="button" onclick="adicionarItemEstoque()">Adicionar</button>
+        </form>
+      </div>
+
+      <div id="containerTabelaEstoque">
+        <div id="divTabelaEstoque">
+          <table border="1">
+            <thead>
+              <tr>
+                <th>Nome</th>
+                <th>Valor</th>
+                <th>Quantidade</th>
+                <th>Tipo</th>
+              </tr>
+            </thead>
+            <tbody id="tabelaEstoque"></tbody>
+          </table>
+
+          <button type="button" onclick="resetarEstoque()">Resetar Estoque</button>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

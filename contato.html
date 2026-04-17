@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato</title>
+  <link rel="stylesheet" href="estilo.css" />
+  <link rel="icon" href="logo.jpg" type="image/jpg">
+</head>
+
+<body>
+
+  <nav>
+    <div class="nav-esquerda">
+      <img src="logo.jpg" class="logo-nav" alt="Logo Cachacinha" />
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Inicio</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="novidades.html">Novidades</a>
+      <a href="contato.html">Contato</a>
+      <a href="estoque.html">Estoque</a>
+    </div>
+  </nav>
+
+  <section class="secao-clara">
+    <p class="rotulo">Contato</p>
+    <h2>Fale com a gente</h2>
+
+    <form class="form-contato" action="mailto:contato@cachacinha.com" method="POST" enctype="text/plain">
+
+      <label>
+        Nome:
+        <input type="text" name="Nome" required>
+      </label>
+
+      <label>
+        Email:
+        <input type="email" name="Email" required>
+      </label>
+
+      <label>
+        Mensagem:
+        <textarea name="Mensagem" required></textarea>
+      </label>
+
+      <button type="submit" class="btn-laranja btn-enviar">
+        Enviar →
+      </button>
+
+    </form>
+
+    <div class="texto-contato">
+      <p>
+        Se tiver dúvidas, sugestões ou quiser fazer um pedido especial,
+        manda uma mensagem pra equipe da <strong>Cachacinha</strong>.
+      </p>
+
+      <p class="email-contato">
+        <strong>Email:</strong> contato@cachacinha.com
+      </p>
+
+      <p class="aviso-contato">
+        * Ao clicar em enviar, seu aplicativo de email será aberto automaticamente.
+      </p>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>&copy; 2026 — Cachacinha Delivery de Bebidas LTDA</p>
+  </footer>
+
+</body>
+</html>

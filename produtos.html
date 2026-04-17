@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos Disponíveis</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="icon" href="logo.jpg" type="image/jpg">
+</head>
+
+<body>
+
+  <!-- MODAL VERIFICAÇÃO DE IDADE -->
+<div class="fundo-modal" id="fundoModal">
+  <div class="modal-idade">
+    <h2>Verificação de idade</h2>
+    <p>Você tem 18 anos ou mais?</p>
+
+    <div class="botoes-modal">
+      <button class="btn-sim" onclick="permitirAcesso()">Sim</button>
+      <button class="btn-nao" onclick="negarAcesso()">Não</button>
+    </div>
+  </div>
+</div>
+
+    <nav>
+    <div class="nav-esquerda">
+      <img src="logo.jpg" class="logo-nav" alt="Logo Cachacinha" />
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Inicio</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="produtos.html">Produtos</a>
+      <a href="novidades.html">Novidades</a>
+      <a href="contato.html">Contato</a>
+      <a href="estoque.html">Estoque</a>
+    </div>
+  </nav>
+
+    <section class="produtos-section">
+        <h1>Produtos Disponíveis</h1>
+        <div id="containerProdutos"></div>
+    </section>
+    
+<!-- SIDEBAR DO CARRINHO -->
+  <div id="carrinhoSidebar" class="sidebar-carrinho">
+    
+    <div class="topo-carrinho">
+      <h2>Carrinho</h2>
+      <button class="btn-fechar" onclick="fecharCarrinho()">X</button>
+    </div>
+
+    <ul id="listaCarrinho"></ul>
+    <p id="totalPedido"></p>
+
+    <button class="btn-finalizar" type="button" onclick="finalizarPedido()">
+      Finalizar Pedido
+    </button>
+
+    <button class="btn-resetar" type="button" onclick="resetarCarrinho()">
+      Limpar Carrinho
+    </button>
+
+  </div>
+
+      
+
+      <script src="script.js"></script>
+  </body>
+
+</html>
